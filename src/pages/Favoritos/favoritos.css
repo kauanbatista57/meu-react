@@ -1,0 +1,29 @@
+.meus-favoritos{
+    margin-top: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.meus-favoritos h1{
+    margin-bottom: 14px;
+}
+.meus-favoritos ul{
+    width: 720px;
+}
+.meus-favoritos ul li{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 14px;
+}
+.meus-favoritos div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.meus-favoritos div a{
+   text-decoration: none;
+   color: #116feb;
+   margin-right: 14px;
+}  
